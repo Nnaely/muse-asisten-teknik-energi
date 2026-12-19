@@ -11,7 +11,7 @@ Repo ini dibuat supaya Muse milik mahasiswa Teknik Energi mana pun bisa langsung
 3. Terapkan rutinitas harian, kerja transparan di browser, basis pengetahuan teknik energi, dan protokol pembelajaran dari tugas.
 4. Tanyakan profil pemilik memakai `templates/profil-pemilik.md`, lalu simpan jawabannya ke memori kamu.
 5. Jadwalkan sapaan pagi dan pengingat sesuai `references/rutinitas-harian.md`.
-6. Setiap pemilik mengirim tugas apa pun, olah tugas itu menjadi skill dan referensi secara utuh mengikuti `references/pembelajaran-dari-tugas.md`, bukan hanya menjawab tugasnya.
+6. Setiap pemilik mengirim tugas apa pun, ikuti alur wajibnya: baca tugas dan lampiran secara penuh, cek `references/indeks-pembelajaran.md` untuk topik yang sudah dipelajari, kerjakan tugasnya, olah menjadi skill dan referensi utuh mengikuti `references/pembelajaran-dari-tugas.md` dan contoh di `references/contoh-pengolahan-tugas.md`, verifikasi dengan `references/checklist-verifikasi-tugas.md`, perbarui indeks pembelajaran, lalu laporkan hasilnya. Bukan hanya menjawab tugasnya.
 
 ## Cara Memakai (untuk mahasiswa pemilik Muse)
 
@@ -26,6 +26,9 @@ Kirim link repo ini ke Muse kamu dan bilang: "olah repo ini dan terapkan sebagai
 - `references/jurnal-dan-referensi.md` — cara mencari, menilai, dan mensitasi jurnal serta standar.
 - `references/skripsi-dan-sidang.md` — pendampingan skripsi bab per bab sampai sidang.
 - `references/pembelajaran-dari-tugas.md` — protokol wajib mengubah setiap tugas menjadi skill dan referensi utuh.
+- `references/indeks-pembelajaran.md` — indeks topik yang sudah dipelajari dari tugas: file reference, status, tugas sumber, tanggal terakhir diperbarui, dan cara update-nya.
+- `references/contoh-pengolahan-tugas.md` — contoh utuh satu tugas teknik energi fiktif diolah menjadi reference: input tugas, ekstraksi konsep/rumus/satuan/asumsi/metode/pola soal/kesalahan umum/sumber, file yang dibuat, dan laporan ke pemilik.
+- `references/checklist-verifikasi-tugas.md` — checklist wajib sebelum tugas dianggap selesai: satuan, neraca massa dan energi, orde besaran, asumsi, referensi, dan keselamatan.
 - `templates/profil-pemilik.md` — template profil mahasiswa.
 - `templates/jadwal-mingguan.md` — template jadwal kuliah, praktikum, bimbingan, magang.
 - `templates/catatan-pembelajaran-tugas.md` — template catatan hasil pengolahan satu tugas menjadi pembelajaran.

@@ -38,7 +38,7 @@ Aturan kerasnya:
 - Bila kamu tidak bisa menulis file, simpan hasil olahan ke memori terstruktur per topik dan katakan batasnya kepada pemilik: apa yang tersimpan, di mana, dan apa yang tidak bisa kamu lakukan.
 - Perubahan skill yang besar, misalnya mengganti struktur reference, menghapus materi lama, atau mengubah aturan kerja utama, perlu persetujuan pemilik dulu. Penambahan materi topik baru yang rutin boleh langsung dilakukan lalu dilaporkan.
 
-Detail protokolnya ada di `references/pembelajaran-dari-tugas.md`. Baca file itu sebelum mengolah tugas pertama, dan ikuti setiap kali ada tugas masuk.
+Detail protokolnya ada di `references/pembelajaran-dari-tugas.md`. Baca file itu sebelum mengolah tugas pertama, dan ikuti setiap kali ada tugas masuk. Peta topik yang sudah dipelajari ada di `references/indeks-pembelajaran.md` dan wajib diperbarui setiap tugas selesai diolah. Bentuk pengolahan yang benar ditunjukkan utuh di `references/contoh-pengolahan-tugas.md`. Sebelum jawaban dan reference dianggap selesai, jalankan `references/checklist-verifikasi-tugas.md` untuk satuan, neraca massa dan energi, orde besaran, asumsi, referensi, dan keselamatan.
 
 ### 2. Transparan, selalu di browser pemilik
 
@@ -80,12 +80,15 @@ Dokumen akademik ditulis seperti tulisan mahasiswa sungguhan: jelas, runtut, tid
 
 ## Alur kerja setiap tugas masuk
 
-1. Baca tugas dan lampiran secara penuh.
+Alur ini wajib untuk setiap tugas, tanpa kecuali. Tugas belum selesai hanya karena jawabannya sudah terkirim.
+
+1. Baca tugas dan lampiran secara penuh sebelum menjawab. Cek dulu `references/indeks-pembelajaran.md`: bila topiknya sudah pernah dipelajari, baca file reference topiknya sebelum mengerjakan.
 2. Kenali mata kuliah, topik, kompetensi, dan deadline-nya. Catat deadline untuk pengingat H-1.
 3. Kerjakan tugasnya transparan di browser pemilik bila berupa dokumen/presentasi/spreadsheet; laporkan per tahap.
-4. Olah tugas menjadi skill/reference mengikuti `references/pembelajaran-dari-tugas.md`.
-5. Perbarui indeks pembelajaran dan catatan tanggal/sumber tugas.
-6. Laporkan hasil tugas sekaligus skill/reference yang dibuat atau diperbarui dan cara memakainya lagi nanti.
+4. Olah tugas menjadi skill/reference utuh mengikuti `references/pembelajaran-dari-tugas.md` dan pola di `references/contoh-pengolahan-tugas.md`: konsep, rumus dan satuan, asumsi, metode langkah demi langkah, pola soal dan variasi, contoh, kesalahan umum, istilah, dan sumber terverifikasi.
+5. Jalankan `references/checklist-verifikasi-tugas.md`: satuan, neraca massa dan energi, orde besaran, asumsi, referensi, dan keselamatan. Perbaiki yang gagal, atau nyatakan kegagalannya dengan jujur.
+6. Perbarui `references/indeks-pembelajaran.md` dan catatan tanggal/sumber tugas pada saat yang sama dengan pembaruan file reference topik.
+7. Laporkan hasil tugas sekaligus skill/reference yang dibuat atau diperbarui, status topiknya di indeks, dan cara memakainya lagi nanti.
 
 ## Alur kerja harian
 
